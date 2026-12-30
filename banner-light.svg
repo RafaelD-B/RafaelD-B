@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-labelledby="t"><title id="t">Rafael Duarte Beltran, database engineer</title>
+<style>.m{font:17px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}.h{font:700 44px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:-1px}.s{font:19px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.c{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.c{animation:none}}</style>
+<rect x=".5" y=".5" width="999" height="399" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text class="h" x="40" y="74" fill="#1f2328">Rafael Duarte Beltran</text>
+<text class="s" x="41" y="108" fill="#59636e">Database engineer. I keep production fast, and build the tools I wish I had.</text>
+<line x1="40" x2="960" y1="136" y2="136" stroke="#d0d7de"/>
+<text class="m" x="40" y="174" xml:space="preserve"><tspan fill="#59636e">rafael=# </tspan><tspan fill="#6f42c1">EXPLAIN ANALYZE</tspan><tspan fill="#1f2328"> SELECT * FROM engineers WHERE name = </tspan><tspan fill="#1a7f37">&#x27;Rafael&#x27;</tspan><tspan fill="#1f2328">;</tspan></text>
+<text class="m" x="40" y="218" xml:space="preserve"><tspan fill="#1f2328">Append  </tspan><tspan fill="#59636e">(role=DBA  years=5+  loops=production)</tspan></text>
+<text class="m" x="40" y="248" xml:space="preserve"><tspan fill="#6f42c1">  -&gt;  </tspan><tspan fill="#1f2328">Index Scan on </tspan><tspan fill="#0550ae">databases</tspan><tspan fill="#59636e">            PostgreSQL, MySQL, SQL Server, ClickHouse</tspan><tspan fill="#1a7f37"></tspan></text>
+<text class="m" x="40" y="278" xml:space="preserve"><tspan fill="#6f42c1">  -&gt;  </tspan><tspan fill="#1f2328">Bitmap Heap Scan on </tspan><tspan fill="#0550ae">streams</tspan><tspan fill="#59636e">        Kafka CDC, primary CPU </tspan><tspan fill="#1a7f37">99% -&gt; 30%</tspan></text>
+<text class="m" x="40" y="308" xml:space="preserve"><tspan fill="#6f42c1">  -&gt;  </tspan><tspan fill="#1f2328">Seq Scan on </tspan><tspan fill="#0550ae">code</tspan><tspan fill="#59636e">                   Rust, Go, Python, TypeScript</tspan><tspan fill="#1a7f37"></tspan></text>
+<text class="m" x="40" y="338" xml:space="preserve"><tspan fill="#6f42c1">  -&gt;  </tspan><tspan fill="#1f2328">Parallel Seq Scan on </tspan><tspan fill="#0550ae">agents</tspan><tspan fill="#59636e">        your databases, not your passwords</tspan><tspan fill="#1a7f37"></tspan></text>
+<text class="m" x="40" y="372" xml:space="preserve" fill="#59636e">rafael=# </text><rect class="c" x="133" y="357" width="10" height="19" fill="#6f42c1"/></svg>
