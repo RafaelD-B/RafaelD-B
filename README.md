@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" alt="Rafael Duarte Beltran, database engineer. PostgreSQL, MySQL, SQL Server and ClickHouse in production; Kafka CDC that cut primary CPU from 99% to 30%; Rust, Go, Python and TypeScript." width="100%">
+  <img src="banner-light.svg" alt="Rafael Duarte Beltran, database engineer. PostgreSQL, MySQL, SQL Server and ClickHouse in production; MongoDB, Redis and OpenSearch; Kafka CDC that cut primary CPU from 99% to 30%; Rust, Go, Python and TypeScript." width="100%">
 </picture>
 
 ### Building
